@@ -463,6 +463,182 @@ const MENU_DATA = {
   }
 };
 
+
+// Merge Account, Calendar & Contact translations into all 6 languages
+const EXTRA_I18N = {
+  "en": {
+    "navReserve": "Reserve",
+    "navVisit": "Contact",
+    "btnAccount": "Account",
+    "resEyebrow": "Table Booking • Animated Calendar",
+    "resTitle": "Reserve Your Table",
+    "resDesc": "Pick a date on our vintage flip calendar, choose your guests and time, and save the booking straight to your account or confirm on WhatsApp.",
+    "calStamp": "BAY SQUARE • DUBAI",
+    "resTipTitle": "Instant Account Tracking",
+    "resTipBody": "Confirmed bookings appear in your Account panel so you can review or cancel anytime.",
+    "lblSelectTime": "Time Slot",
+    "lblNote": "Special Request",
+    "btnConfirmBooking": "Confirm Reservation",
+    "btnDirections": "Open in Google Maps →",
+    "acctEyebrow": "Member Access",
+    "acctTitle": "Your Batliwala Account",
+    "acctDesc": "Sign in or create an account to view your reservations and orders.",
+    "tabSignIn": "Sign In",
+    "tabSignUp": "Create Account",
+    "lblEmail": "Email",
+    "lblPassword": "Password",
+    "btnSignIn": "Sign In",
+    "btnCreateAcct": "Create Account",
+    "acctDemoNote": "Demo mode: accounts & bookings are saved locally in your browser.",
+    "profileEyebrow": "Welcome Back",
+    "btnSignOut": "Sign Out",
+    "ordersTitle": "My Reservations & Orders"
+  },
+  "ar": {
+    "navReserve": "احجز",
+    "navVisit": "تواصل",
+    "btnAccount": "حسابي",
+    "resEyebrow": "حجز طاولة • تقويم تفاعلي",
+    "resTitle": "احجز طاولتك",
+    "resDesc": "اختر التاريخ من التقويم الكلاسيكي وعدد الضيوف والوقت، ثم احفظ الحجز في حسابك أو أرسله عبر واتساب.",
+    "calStamp": "باي سكوير • دبي",
+    "resTipTitle": "متابعة فورية من حسابك",
+    "resTipBody": "تظهر جميع الحجوزات المؤكدة داخل لوحة حسابك لمراجعتها أو إلغائها في أي وقت.",
+    "lblSelectTime": "اختر الوقت",
+    "lblNote": "ملاحظة خاصة",
+    "btnConfirmBooking": "تأكيد الحجز",
+    "btnDirections": "افتح في خرائط جوجل ←",
+    "acctEyebrow": "حساب الأعضاء",
+    "acctTitle": "حسابك في باتليوالا",
+    "acctDesc": "سجل الدخول أو أنشئ حساباً لمتابعة حجوزاتك وطلباتك.",
+    "tabSignIn": "تسجيل الدخول",
+    "tabSignUp": "إنشاء حساب",
+    "lblEmail": "البريد الإلكتروني",
+    "lblPassword": "كلمة المرور",
+    "btnSignIn": "دخول",
+    "btnCreateAcct": "إنشاء حساب",
+    "acctDemoNote": "وضع العرض: يتم حفظ الحسابات والحجوزات محلياً في متصفحك.",
+    "profileEyebrow": "أهلاً بعودتك",
+    "btnSignOut": "خروج",
+    "ordersTitle": "حجوزاتي وطلباتي"
+  },
+  "ru": {
+    "navReserve": "Бронь",
+    "navVisit": "Контакты",
+    "btnAccount": "Аккаунт",
+    "resEyebrow": "Бронирование • Анимированный календарь",
+    "resTitle": "Забронировать столик",
+    "resDesc": "Выберите дату на винтажном календаре, число гостей и время — сохраните бронь в аккаунте или подтвердите в WhatsApp.",
+    "calStamp": "БАЙ СКВЕР • ДУБАЙ",
+    "resTipTitle": "Отслеживание в аккаунте",
+    "resTipBody": "Подтверждённые брони сохраняются в вашем профиле — их можно просмотреть или отменить в любой момент.",
+    "lblSelectTime": "Время визита",
+    "lblNote": "Пожелание",
+    "btnConfirmBooking": "Подтвердить бронь",
+    "btnDirections": "Открыть в Google Maps →",
+    "acctEyebrow": "Личный кабинет",
+    "acctTitle": "Ваш аккаунт Batliwala",
+    "acctDesc": "Войдите или зарегистрируйтесь, чтобы видеть свои бронирования и заказы.",
+    "tabSignIn": "Вход",
+    "tabSignUp": "Регистрация",
+    "lblEmail": "Email",
+    "lblPassword": "Пароль",
+    "btnSignIn": "Войти",
+    "btnCreateAcct": "Создать аккаунт",
+    "acctDemoNote": "Демо-режим: аккаунты и брони сохраняются локально в браузере.",
+    "profileEyebrow": "С возвращением",
+    "btnSignOut": "Выйти",
+    "ordersTitle": "Мои брони и заказы"
+  },
+  "az": {
+    "navReserve": "Rezerv",
+    "navVisit": "Əlaqə",
+    "btnAccount": "Hesab",
+    "resEyebrow": "Masa Rezervasiyası • Animasiyalı Kalendar",
+    "resTitle": "Masanızı Rezerv Edin",
+    "resDesc": "Kalendardan tarix, qonaq sayı və saat seçin — rezervasiyanı birbaşa hesabınızda saxlayın və ya WhatsApp-da təsdiqləyin.",
+    "calStamp": "BAY SQUARE • DUBAY",
+    "resTipTitle": "Hesabdan Dərhal İzləmə",
+    "resTipBody": "Təsdiqlənmiş rezervasiyalarınız Hesab panelində görünür; istədiyiniz vaxt baxa və ya ləğv edə bilərsiniz.",
+    "lblSelectTime": "Saat Seçimi",
+    "lblNote": "Xüsusi Qeyd",
+    "btnConfirmBooking": "Rezervasiyanı Təsdiqlə",
+    "btnDirections": "Google Maps-də Aç →",
+    "acctEyebrow": "İstifadəçi Girişi",
+    "acctTitle": "Batliwala Hesabınız",
+    "acctDesc": "Sifariş və rezervasiyalarınızı görmək üçün daxil olun və ya yeni hesab açın.",
+    "tabSignIn": "Daxil ol",
+    "tabSignUp": "Hesab yarat",
+    "lblEmail": "E-poçt",
+    "lblPassword": "Şifrə",
+    "btnSignIn": "Daxil ol",
+    "btnCreateAcct": "Hesab yarat",
+    "acctDemoNote": "Demo rejim: hesablar və rezervasiyalar brauzerinizdə lokal saxlanılır.",
+    "profileEyebrow": "Xoş gəldiniz",
+    "btnSignOut": "Çıxış",
+    "ordersTitle": "Sifarişlərim və Rezervasiyalarım"
+  },
+  "tr": {
+    "navReserve": "Rezervasyon",
+    "navVisit": "İletişim",
+    "btnAccount": "Hesap",
+    "resEyebrow": "Masa Rezervasyonu • Animasyonlu Takvim",
+    "resTitle": "Masanızı Ayırtın",
+    "resDesc": "Takvimden tarih, kişi sayısı ve saat seçin — rezervasyonu hesabınıza kaydedin veya WhatsApp üzerinden onaylayın.",
+    "calStamp": "BAY SQUARE • DUBAİ",
+    "resTipTitle": "Hesaptan Anında Takip",
+    "resTipBody": "Onaylanan rezervasyonlarınız Hesap panelinde görünür; istediğiniz zaman inceleyebilir veya iptal edebilirsiniz.",
+    "lblSelectTime": "Saat Seçimi",
+    "lblNote": "Özel Not",
+    "btnConfirmBooking": "Rezervasyonu Onayla",
+    "btnDirections": "Google Maps’te Aç →",
+    "acctEyebrow": "Üye Girişi",
+    "acctTitle": "Batliwala Hesabınız",
+    "acctDesc": "Rezervasyonlarınızı ve siparişlerinizi görmek için giriş yapın veya hesap oluşturun.",
+    "tabSignIn": "Giriş Yap",
+    "tabSignUp": "Hesap Oluştur",
+    "lblEmail": "E-posta",
+    "lblPassword": "Şifre",
+    "btnSignIn": "Giriş Yap",
+    "btnCreateAcct": "Hesap Oluştur",
+    "acctDemoNote": "Demo mod: hesaplar ve rezervasyonlar tarayıcınızda yerel olarak saklanır.",
+    "profileEyebrow": "Tekrar Hoş Geldiniz",
+    "btnSignOut": "Çıkış",
+    "ordersTitle": "Rezervasyonlarım ve Siparişlerim"
+  },
+  "hi": {
+    "navReserve": "बुकिंग",
+    "navVisit": "संपर्क",
+    "btnAccount": "अकाउंट",
+    "resEyebrow": "टेबल बुकिंग • एनिमेटेड कैलेंडर",
+    "resTitle": "अपनी टेबल बुक करें",
+    "resDesc": "कैलेंडर से तारीख, मेहमानों की संख्या और समय चुनें — बुकिंग अपने अकाउंट में सेव करें या WhatsApp पर भेजें।",
+    "calStamp": "बे स्क्वायर • दुबई",
+    "resTipTitle": "अकाउंट में तुरंत ट्रैकिंग",
+    "resTipBody": "कन्फ़र्म की गई बुकिंग आपके अकाउंट पैनल में दिखेंगी, जिन्हें आप कभी भी देख या रद्द कर सकते हैं।",
+    "lblSelectTime": "समय चुनें",
+    "lblNote": "विशेष अनुरोध",
+    "btnConfirmBooking": "बुकिंग कन्फ़र्म करें",
+    "btnDirections": "Google Maps में खोलें →",
+    "acctEyebrow": "मेंबर एक्सेस",
+    "acctTitle": "आपका बाटलीवाला अकाउंट",
+    "acctDesc": "अपनी बुकिंग और ऑर्डर देखने के लिए साइन इन करें या नया अकाउंट बनाएँ।",
+    "tabSignIn": "साइन इन",
+    "tabSignUp": "अकाउंट बनाएँ",
+    "lblEmail": "ईमेल",
+    "lblPassword": "पासवर्ड",
+    "btnSignIn": "साइन इन करें",
+    "btnCreateAcct": "अकाउंट बनाएँ",
+    "acctDemoNote": "डेमो मोड: अकाउंट और बुकिंग आपके ब्राउज़र में लोकली सेव होते हैं।",
+    "profileEyebrow": "वापस स्वागत है",
+    "btnSignOut": "साइन आउट",
+    "ordersTitle": "मेरी बुकिंग और ऑर्डर"
+  }
+};
+Object.keys(EXTRA_I18N).forEach((lang) => {
+  if (TRANSLATIONS[lang]) Object.assign(TRANSLATIONS[lang], EXTRA_I18N[lang]);
+});
+
 document.addEventListener('DOMContentLoaded', () => {
   const header = document.getElementById('siteHeader');
   const hamburgerBtn = document.getElementById('hamburgerBtn');
@@ -705,4 +881,401 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     revealItems.forEach((el) => el.classList.add('visible'));
   }
+
+  // =========================================================
+  // Toast Banner Helper
+  // =========================================================
+  const toastBanner = document.getElementById('toastBanner');
+  let toastTimer;
+  function showToast(msg) {
+    if (!toastBanner) return;
+    toastBanner.textContent = msg;
+    toastBanner.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastBanner.classList.remove('show'), 3200);
+  }
+
+  // =========================================================
+  // User Account & Orders Modal (localStorage Demo Backend)
+  // =========================================================
+  const USERS_KEY = 'batliwala_users_v1';
+  const SESSION_KEY = 'batliwala_session_v1';
+  const BOOKINGS_KEY = 'batliwala_bookings_v1';
+
+  const readJson = (k, fallback) => {
+    try {
+      const val = localStorage.getItem(k);
+      return val ? JSON.parse(val) : fallback;
+    } catch {
+      return fallback;
+    }
+  };
+  const writeJson = (k, v) => {
+    try { localStorage.setItem(k, JSON.stringify(v)); } catch {}
+  };
+
+  const openAccountBtn = document.getElementById('openAccountBtn');
+  const accountBtnLabel = document.getElementById('accountBtnLabel');
+  const accountBadge = document.getElementById('accountBadge');
+  const accountModal = document.getElementById('accountModal');
+  const closeAccountModal = document.getElementById('closeAccountModal');
+  const authView = document.getElementById('authView');
+  const profileView = document.getElementById('profileView');
+  const authTabs = document.querySelectorAll('.acct-tab');
+  const signInForm = document.getElementById('signInForm');
+  const signUpForm = document.getElementById('signUpForm');
+  const authError = document.getElementById('authError');
+  const profileUserName = document.getElementById('profileUserName');
+  const profileUserEmail = document.getElementById('profileUserEmail');
+  const signOutBtn = document.getElementById('signOutBtn');
+  const ordersList = document.getElementById('ordersList');
+  const ordersCount = document.getElementById('ordersCount');
+
+  function getCurrentUser() {
+    const email = readJson(SESSION_KEY, null);
+    if (!email) return null;
+    const users = readJson(USERS_KEY, []);
+    return users.find((u) => u.email === email) || null;
+  }
+
+  function getAllBookings() {
+    return readJson(BOOKINGS_KEY, []);
+  }
+
+  function getUserBookings(user) {
+    const all = getAllBookings();
+    if (!user) return all.filter((b) => b.ownerEmail === 'guest');
+    return all.filter((b) => b.ownerEmail === user.email || b.ownerEmail === 'guest');
+  }
+
+  function updateAccountUI() {
+    const user = getCurrentUser();
+    const myBookings = getUserBookings(user).filter((b) => b.status !== 'Cancelled');
+    if (accountBadge) {
+      accountBadge.textContent = String(myBookings.length);
+      accountBadge.hidden = myBookings.length === 0;
+    }
+    if (accountBtnLabel) {
+      if (user) {
+        accountBtnLabel.removeAttribute('data-i18n');
+        accountBtnLabel.textContent = user.name.split(' ')[0];
+      } else {
+        accountBtnLabel.setAttribute('data-i18n', 'btnAccount');
+        const lang = (document.getElementById('langSelect') && document.getElementById('langSelect').value) || 'en';
+        accountBtnLabel.textContent = (TRANSLATIONS[lang] && TRANSLATIONS[lang].btnAccount) || 'Account';
+      }
+    }
+    if (!authView || !profileView) return;
+    if (user) {
+      authView.hidden = true;
+      profileView.hidden = false;
+      if (profileUserName) profileUserName.textContent = user.name;
+      if (profileUserEmail) profileUserEmail.textContent = user.email;
+      renderOrdersList(user);
+    } else {
+      authView.hidden = false;
+      profileView.hidden = true;
+    }
+  }
+
+  function renderOrdersList(user) {
+    if (!ordersList) return;
+    const list = getUserBookings(user).slice().reverse();
+    if (ordersCount) ordersCount.textContent = String(list.length);
+    if (list.length === 0) {
+      ordersList.innerHTML = '<div class="orders-empty">No reservations yet. Pick a date on the calendar below to reserve your table!</div>';
+      return;
+    }
+    ordersList.innerHTML = list.map((b) => {
+      const isCancelled = b.status === 'Cancelled';
+      const waText = encodeURIComponent(
+        `Hi Batliwala & Co.! Booking ${b.id}\n• Name: ${b.name}\n• Date: ${b.dateLabel}\n• Time: ${b.time}\n• Guests: ${b.guests}${b.note ? '\n• Note: ' + b.note : ''}`
+      );
+      return `
+        <div class="order-card">
+          <div class="order-card-top">
+            <span class="order-id">#${b.id}</span>
+            <span class="order-status ${isCancelled ? 'cancelled' : ''}">${b.status}</span>
+          </div>
+          <div class="order-meta">${b.dateLabel} &bull; ${b.time} &bull; ${b.guests} Guests</div>
+          ${b.note ? `<div class="order-note">${b.note}</div>` : ''}
+          <div class="order-actions">
+            <a href="https://wa.me/971502728727?text=${waText}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            ${!isCancelled ? `<button type="button" class="order-cancel-btn" data-cancel-id="${b.id}">Cancel</button>` : ''}
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    ordersList.querySelectorAll('.order-cancel-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.cancelId;
+        const all = getAllBookings();
+        const found = all.find((x) => x.id === id);
+        if (found) found.status = 'Cancelled';
+        writeJson(BOOKINGS_KEY, all);
+        updateAccountUI();
+        showToast(`Booking #${id} cancelled`);
+      });
+    });
+  }
+
+  function openAccountModalFn() {
+    if (!accountModal) return;
+    updateAccountUI();
+    accountModal.classList.add('open');
+    accountModal.setAttribute('aria-hidden', 'false');
+    if (authError) authError.textContent = '';
+  }
+
+  function closeAccountModalFn() {
+    if (!accountModal) return;
+    accountModal.classList.remove('open');
+    accountModal.setAttribute('aria-hidden', 'true');
+  }
+
+  if (openAccountBtn) openAccountBtn.addEventListener('click', openAccountModalFn);
+  if (closeAccountModal) closeAccountModal.addEventListener('click', closeAccountModalFn);
+  if (accountModal) {
+    accountModal.addEventListener('click', (e) => {
+      if (e.target === accountModal) closeAccountModalFn();
+    });
+  }
+
+  authTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      authTabs.forEach((t) => t.classList.remove('active'));
+      tab.classList.add('active');
+      const isSignIn = tab.dataset.authTab === 'signin';
+      if (signInForm) signInForm.hidden = !isSignIn;
+      if (signUpForm) signUpForm.hidden = isSignIn;
+      if (authError) authError.textContent = '';
+    });
+  });
+
+  if (signUpForm) {
+    signUpForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('signUpName').value.trim();
+      const email = document.getElementById('signUpEmail').value.trim().toLowerCase();
+      const pass = document.getElementById('signUpPass').value;
+      const users = readJson(USERS_KEY, []);
+      if (users.some((u) => u.email === email)) {
+        if (authError) authError.textContent = 'An account with this email already exists.';
+        return;
+      }
+      users.push({ name, email, pass });
+      writeJson(USERS_KEY, users);
+      writeJson(SESSION_KEY, email);
+      // Attach any prior guest bookings to new user
+      const all = getAllBookings().map((b) => (b.ownerEmail === 'guest' ? { ...b, ownerEmail: email } : b));
+      writeJson(BOOKINGS_KEY, all);
+      updateAccountUI();
+      showToast(`Welcome, ${name.split(' ')[0]}!`);
+    });
+  }
+
+  if (signInForm) {
+    signInForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('signInEmail').value.trim().toLowerCase();
+      const pass = document.getElementById('signInPass').value;
+      const users = readJson(USERS_KEY, []);
+      const user = users.find((u) => u.email === email && u.pass === pass);
+      if (!user) {
+        if (authError) authError.textContent = 'Invalid email or password. Try creating an account first.';
+        return;
+      }
+      writeJson(SESSION_KEY, email);
+      updateAccountUI();
+      showToast(`Welcome back, ${user.name.split(' ')[0]}!`);
+    });
+  }
+
+  if (signOutBtn) {
+    signOutBtn.addEventListener('click', () => {
+      localStorage.removeItem(SESSION_KEY);
+      updateAccountUI();
+      showToast('Signed out');
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeAccountModalFn();
+  });
+
+  // =========================================================
+  // Interactive Animated Flip Calendar Reservation Widget
+  // =========================================================
+  const calDaysGrid = document.getElementById('calDaysGrid');
+  const calMonthLabel = document.getElementById('calMonthLabel');
+  const calPrevMonth = document.getElementById('calPrevMonth');
+  const calNextMonth = document.getElementById('calNextMonth');
+  const flipMonthYear = document.getElementById('flipMonthYear');
+  const flipWeekday = document.getElementById('flipWeekday');
+  const flipDayNum = document.getElementById('flipDayNum');
+  const flipBody = document.getElementById('flipBody');
+  const flipGuestPill = document.getElementById('flipGuestPill');
+  const flipTimePill = document.getElementById('flipTimePill');
+  const guestPills = document.querySelectorAll('#guestPills .sel-pill');
+  const timePills = document.querySelectorAll('#timePills .sel-pill');
+  const calGuestName = document.getElementById('calGuestName');
+  const calGuestNote = document.getElementById('calGuestNote');
+  const confirmCalBookingBtn = document.getElementById('confirmCalBookingBtn');
+  const waCalBookingBtn = document.getElementById('waCalBookingBtn');
+  const resFeedback = document.getElementById('resFeedback');
+
+  if (calDaysGrid) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    let viewYear = today.getFullYear();
+    let viewMonth = today.getMonth();
+    let selectedDate = new Date(today.getTime());
+    let selectedGuests = '4';
+    let selectedTime = '8:00 PM';
+
+    const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    const WEEKDAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+    function triggerFlipAnimation() {
+      if (!flipBody) return;
+      flipBody.classList.remove('is-flipping');
+      void flipBody.offsetWidth;
+      flipBody.classList.add('is-flipping');
+    }
+
+    function updateFlipCard(animate) {
+      if (animate) triggerFlipAnimation();
+      if (flipMonthYear) flipMonthYear.textContent = `${MONTHS[selectedDate.getMonth()]} ${selectedDate.getFullYear()}`.toUpperCase();
+      if (flipWeekday) flipWeekday.textContent = WEEKDAYS[selectedDate.getDay()].toUpperCase();
+      if (flipDayNum) flipDayNum.textContent = String(selectedDate.getDate()).padStart(2, '0');
+      if (flipGuestPill) flipGuestPill.textContent = `${selectedGuests} Guests`;
+      if (flipTimePill) flipTimePill.textContent = selectedTime;
+    }
+
+    function renderCalendar() {
+      if (calMonthLabel) calMonthLabel.textContent = `${MONTHS[viewMonth]} ${viewYear}`;
+      calDaysGrid.innerHTML = '';
+      const firstDay = new Date(viewYear, viewMonth, 1);
+      // Monday-first offset
+      const startOffset = (firstDay.getDay() + 6) % 7;
+      const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+
+      for (let i = 0; i < startOffset; i++) {
+        const empty = document.createElement('div');
+        empty.className = 'cal-day-empty';
+        calDaysGrid.appendChild(empty);
+      }
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const cellDate = new Date(viewYear, viewMonth, d);
+        cellDate.setHours(0, 0, 0, 0);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cal-day-cell';
+        btn.textContent = String(d);
+        if (cellDate < today) btn.disabled = true;
+        if (cellDate.getTime() === today.getTime()) btn.classList.add('is-today');
+        if (cellDate.getTime() === selectedDate.getTime()) btn.classList.add('is-selected');
+        btn.addEventListener('click', () => {
+          selectedDate = cellDate;
+          renderCalendar();
+          updateFlipCard(true);
+        });
+        calDaysGrid.appendChild(btn);
+      }
+      // Restart subtle fade-slide on month change
+      calDaysGrid.style.animation = 'none';
+      void calDaysGrid.offsetWidth;
+      calDaysGrid.style.animation = '';
+    }
+
+    if (calPrevMonth) {
+      calPrevMonth.addEventListener('click', () => {
+        if (viewYear === today.getFullYear() && viewMonth === today.getMonth()) return;
+        viewMonth -= 1;
+        if (viewMonth < 0) { viewMonth = 11; viewYear -= 1; }
+        renderCalendar();
+      });
+    }
+    if (calNextMonth) {
+      calNextMonth.addEventListener('click', () => {
+        viewMonth += 1;
+        if (viewMonth > 11) { viewMonth = 0; viewYear += 1; }
+        renderCalendar();
+      });
+    }
+
+    guestPills.forEach((p) => {
+      p.addEventListener('click', () => {
+        guestPills.forEach((x) => x.classList.remove('active'));
+        p.classList.add('active');
+        selectedGuests = p.dataset.guests;
+        updateFlipCard(false);
+      });
+    });
+
+    timePills.forEach((p) => {
+      p.addEventListener('click', () => {
+        timePills.forEach((x) => x.classList.remove('active'));
+        p.classList.add('active');
+        selectedTime = p.dataset.time;
+        updateFlipCard(false);
+      });
+    });
+
+    function buildDateLabel() {
+      return `${WEEKDAYS[selectedDate.getDay()].slice(0, 3)}, ${selectedDate.getDate()} ${MONTHS[selectedDate.getMonth()]} ${selectedDate.getFullYear()}`;
+    }
+
+    if (confirmCalBookingBtn) {
+      confirmCalBookingBtn.addEventListener('click', () => {
+        const user = getCurrentUser();
+        const name = (calGuestName && calGuestName.value.trim()) || (user ? user.name : 'Guest');
+        const note = (calGuestNote && calGuestNote.value.trim()) || '';
+        const booking = {
+          id: 'BW' + Math.floor(1000 + Math.random() * 9000),
+          ownerEmail: user ? user.email : 'guest',
+          name,
+          guests: selectedGuests,
+          time: selectedTime,
+          dateLabel: buildDateLabel(),
+          note,
+          status: 'Confirmed'
+        };
+        const all = getAllBookings();
+        all.push(booking);
+        writeJson(BOOKINGS_KEY, all);
+        updateAccountUI();
+        triggerFlipAnimation();
+        if (resFeedback) {
+          resFeedback.textContent = `✓ Reservation #${booking.id} saved to your Account for ${booking.dateLabel} at ${booking.time}!`;
+        }
+        showToast(`Table reserved (#${booking.id})!`);
+      });
+    }
+
+    if (waCalBookingBtn) {
+      waCalBookingBtn.addEventListener('click', () => {
+        const user = getCurrentUser();
+        const name = (calGuestName && calGuestName.value.trim()) || (user ? user.name : 'Guest');
+        const note = (calGuestNote && calGuestNote.value.trim()) || '';
+        const lines = [
+          'Hi Batliwala & Co.! I would like to reserve a table:',
+          `• Name: ${name}`,
+          `• Date: ${buildDateLabel()}`,
+          `• Time: ${selectedTime}`,
+          `• Guests: ${selectedGuests}`
+        ];
+        if (note) lines.push(`• Note: ${note}`);
+        window.open(`https://wa.me/971502728727?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer');
+      });
+    }
+
+    renderCalendar();
+    updateFlipCard(false);
+  }
+
+  // Initialize Account badge on load
+  updateAccountUI();
 });

@@ -29,7 +29,8 @@
         <a href="#dabba" data-i18n="navDabba">Lunch Dabba</a>
         <a href="#menu-book" data-i18n="navMenu">Menu Book</a>
         <a href="#gallery" data-i18n="navGallery">Memories</a>
-        <a href="#visit" data-i18n="navVisit">Visit</a>
+        <a href="#reservation" data-i18n="navReserve">Reserve</a>
+        <a href="#visit" data-i18n="navVisit">Contact</a>
       </nav>
 
       <div class="nav-actions">
@@ -43,7 +44,12 @@
             <option value="hi">HI</option>
           </select>
         </div>
-        <button class="btn btn-mustard btn-sm" id="openReserveNav" data-i18n="btnBook">Book a Table</button>
+        <button class="btn btn-account btn-sm" id="openAccountBtn" type="button" aria-label="Account">
+          <span class="acct-icon" aria-hidden="true">&#128100;</span>
+          <span id="accountBtnLabel" data-i18n="btnAccount">Account</span>
+          <span class="acct-badge" id="accountBadge" hidden>0</span>
+        </button>
+        <a href="#reservation" class="btn btn-mustard btn-sm" id="navReserveCta" data-i18n="btnBook">Book a Table</a>
         <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -288,6 +294,113 @@
     </div>
   </section>
 
+  <!-- Interactive Animated Calendar Reservation Section -->
+  <section class="section reservation-section" id="reservation">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="eyebrow light" data-i18n="resEyebrow">Table Booking &bull; Animated Calendar</p>
+        <h2 class="section-title light retro-text-sm" data-i18n="resTitle">Reserve Your Table</h2>
+        <p class="section-desc light" data-i18n="resDesc">
+          Pick a date on our vintage flip calendar, choose your guests and time, and save the booking straight to your account or confirm on WhatsApp.
+        </p>
+      </div>
+
+      <div class="reservation-grid reveal">
+        <!-- Left: Vintage Animated Flip Calendar Card -->
+        <div class="cal-visual-col">
+          <div class="flip-calendar" id="flipCalendar" aria-live="polite">
+            <div class="cal-rings" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="cal-header">
+              <span id="flipMonthYear">JANUARY 2027</span>
+            </div>
+            <div class="cal-body" id="flipBody">
+              <div class="cal-weekday" id="flipWeekday">FRIDAY</div>
+              <div class="cal-day-num" id="flipDayNum">01</div>
+              <div class="cal-divider"></div>
+              <div class="cal-summary-pills">
+                <span class="cal-pill" id="flipGuestPill">4 Guests</span>
+                <span class="cal-pill" id="flipTimePill">8:00 PM</span>
+              </div>
+              <div class="cal-stamp" data-i18n="calStamp">BAY SQUARE &bull; DUBAI</div>
+            </div>
+          </div>
+
+          <div class="cal-mini-note">
+            <strong data-i18n="resTipTitle">Instant Account Tracking</strong>
+            <p data-i18n="resTipBody">Confirmed bookings appear in your Account panel so you can review or cancel anytime.</p>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Monthly Calendar + Guests + Time + Confirm -->
+        <div class="cal-picker-card">
+          <div class="cal-picker-head">
+            <button type="button" class="cal-nav-btn" id="calPrevMonth" aria-label="Previous month">&lsaquo;</button>
+            <strong class="cal-picker-title" id="calMonthLabel">January 2027</strong>
+            <button type="button" class="cal-nav-btn" id="calNextMonth" aria-label="Next month">&rsaquo;</button>
+          </div>
+
+          <div class="cal-dow-row" aria-hidden="true">
+            <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+          </div>
+          <div class="cal-days-grid" id="calDaysGrid" role="grid" aria-label="Choose reservation date">
+            <!-- Populated by script.js -->
+          </div>
+
+          <div class="res-controls">
+            <div class="res-field">
+              <label data-i18n="lblGuests">Guests</label>
+              <div class="pill-group" id="guestPills">
+                <button type="button" class="sel-pill" data-guests="2">2</button>
+                <button type="button" class="sel-pill" data-guests="3">3</button>
+                <button type="button" class="sel-pill active" data-guests="4">4</button>
+                <button type="button" class="sel-pill" data-guests="6">6</button>
+                <button type="button" class="sel-pill" data-guests="8+">8+</button>
+              </div>
+            </div>
+
+            <div class="res-field">
+              <label data-i18n="lblSelectTime">Time Slot</label>
+              <div class="pill-group" id="timePills">
+                <button type="button" class="sel-pill" data-time="12:30 PM">12:30 PM</button>
+                <button type="button" class="sel-pill" data-time="2:00 PM">2:00 PM</button>
+                <button type="button" class="sel-pill" data-time="6:30 PM">6:30 PM</button>
+                <button type="button" class="sel-pill active" data-time="8:00 PM">8:00 PM</button>
+                <button type="button" class="sel-pill" data-time="9:30 PM">9:30 PM</button>
+                <button type="button" class="sel-pill" data-time="11:00 PM">11:00 PM</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="calGuestName" data-i18n="lblName">Your Name</label>
+                <input type="text" id="calGuestName" placeholder="e.g., Alex" />
+              </div>
+              <div class="form-group">
+                <label for="calGuestNote" data-i18n="lblNote">Special Request</label>
+                <input type="text" id="calGuestNote" placeholder="e.g., Dabba Lunch / Window seat" />
+              </div>
+            </div>
+
+            <div class="res-btn-row">
+              <button type="button" class="btn btn-crimson btn-lg" id="confirmCalBookingBtn" data-i18n="btnConfirmBooking">
+                Confirm Reservation
+              </button>
+              <button type="button" class="btn btn-mustard btn-lg" id="waCalBookingBtn" data-i18n="btnSendWa">
+                Send via WhatsApp
+              </button>
+            </div>
+            <p class="res-feedback" id="resFeedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Checkerboard Divider Strip -->
+  <div class="checker-strip" aria-hidden="true"></div>
+
   <!-- Visit / Location / Hours Section -->
   <section class="section visit-section" id="visit">
     <div class="container">
@@ -313,12 +426,23 @@
 
           <div class="visit-actions">
             <button class="btn btn-mustard btn-lg" id="openReserveVisit" type="button" data-i18n="btnReserve">Reserve a Table</button>
-            <a href="https://www.instagram.com/batliwaladxb/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">Instagram</a>
+            <a href="https://www.instagram.com/batliwaladxb/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">@batliwaladxb</a>
           </div>
         </div>
 
-        <div class="visit-visual">
-          <img src="https://www.caterermiddleeast.com/cloud/2025/12/19/batliwala-int-1024x768.png" alt="Vintage bar counter inside Batliwala & Co. Dubai" loading="lazy" />
+        <div class="visit-map-col">
+          <div class="map-frame">
+            <iframe
+              title="Batliwala & Co. — DoubleTree by Hilton Dubai Business Bay Map"
+              src="https://maps.google.com/maps?q=DoubleTree+by+Hilton+Dubai+Business+Bay&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=DoubleTree+by+Hilton+Dubai+Business+Bay" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm map-dir-btn" data-i18n="btnDirections">
+            Open in Google Maps &rarr;
+          </a>
         </div>
       </div>
     </div>
@@ -391,6 +515,81 @@
       <p id="lightboxCaption"></p>
     </div>
   </div>
+
+  <!-- User Account & Orders Modal -->
+  <div class="modal-backdrop" id="accountModal" aria-hidden="true">
+    <div class="modal-dialog modal-account" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+      <button class="modal-close" id="closeAccountModal" aria-label="Close modal">&times;</button>
+
+      <!-- Auth View (Signed Out) -->
+      <div id="authView">
+        <p class="eyebrow" data-i18n="acctEyebrow">Member Access</p>
+        <h3 class="modal-title" id="accountModalTitle" data-i18n="acctTitle">Your Batliwala Account</h3>
+        <p class="modal-desc" data-i18n="acctDesc">Sign in or create an account to view your reservations and orders.</p>
+
+        <div class="acct-tabs" role="tablist">
+          <button type="button" class="acct-tab active" data-auth-tab="signin" data-i18n="tabSignIn">Sign In</button>
+          <button type="button" class="acct-tab" data-auth-tab="signup" data-i18n="tabSignUp">Create Account</button>
+        </div>
+
+        <form id="signInForm" class="reserve-form">
+          <div class="form-group">
+            <label for="signInEmail" data-i18n="lblEmail">Email</label>
+            <input type="email" id="signInEmail" required placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="signInPass" data-i18n="lblPassword">Password</label>
+            <input type="password" id="signInPass" required minlength="4" placeholder="••••••••" />
+          </div>
+          <button type="submit" class="btn btn-crimson btn-full" data-i18n="btnSignIn">Sign In</button>
+        </form>
+
+        <form id="signUpForm" class="reserve-form" hidden>
+          <div class="form-group">
+            <label for="signUpName" data-i18n="lblName">Your Name</label>
+            <input type="text" id="signUpName" required placeholder="e.g., Murad" />
+          </div>
+          <div class="form-group">
+            <label for="signUpEmail" data-i18n="lblEmail">Email</label>
+            <input type="email" id="signUpEmail" required placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="signUpPass" data-i18n="lblPassword">Password</label>
+            <input type="password" id="signUpPass" required minlength="4" placeholder="Min. 4 characters" />
+          </div>
+          <button type="submit" class="btn btn-crimson btn-full" data-i18n="btnCreateAcct">Create Account</button>
+        </form>
+        <p class="acct-error" id="authError" aria-live="polite"></p>
+        <p class="acct-demo-note" data-i18n="acctDemoNote">Demo mode: accounts &amp; bookings are saved locally in your browser.</p>
+      </div>
+
+      <!-- Profile / Orders View (Signed In) -->
+      <div id="profileView" hidden>
+        <div class="profile-head">
+          <div>
+            <p class="eyebrow" data-i18n="profileEyebrow">Welcome Back</p>
+            <h3 class="modal-title" id="profileUserName">Guest</h3>
+            <p class="profile-email" id="profileUserEmail"></p>
+          </div>
+          <button type="button" class="btn btn-outline-dark btn-sm" id="signOutBtn" data-i18n="btnSignOut">Sign Out</button>
+        </div>
+
+        <div class="orders-section">
+          <div class="orders-head">
+            <strong data-i18n="ordersTitle">My Reservations &amp; Orders</strong>
+            <span class="orders-count" id="ordersCount">0</span>
+          </div>
+          <div class="orders-list" id="ordersList">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+        <p class="acct-demo-note" data-i18n="acctDemoNote">Demo mode: accounts &amp; bookings are saved locally in your browser.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
