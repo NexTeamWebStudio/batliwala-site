@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batliwala &amp; Co. — Bombay Irani Café &amp; Bar | Dubai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle vintage grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#hero" class="brand-mark">
+        <img src="logo.jpg" alt="Batliwala &amp; Co. Logo" class="brand-logo-img" />
+        <span class="brand-text">
+          <strong>Batliwala &amp; Co.</strong>
+          <small data-i18n="brandTag">Bombay Irani Café &amp; Bar</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#story" data-i18n="navStory">Our Story</a>
+        <a href="#dabba" data-i18n="navDabba">Lunch Dabba</a>
+        <a href="#menu-book" data-i18n="navMenu">Menu Book</a>
+        <a href="#gallery" data-i18n="navGallery">Memories</a>
+        <a href="#visit" data-i18n="navVisit">Visit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher">
+          <select id="langSelect" aria-label="Select Language">
+            <option value="en">EN</option>
+            <option value="ar">AR</option>
+            <option value="ru">RU</option>
+            <option value="az">AZ</option>
+            <option value="tr">TR</option>
+            <option value="hi">HI</option>
+          </select>
+        </div>
+        <button class="btn btn-mustard btn-sm" id="openReserveNav" data-i18n="btnBook">Book a Table</button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" style="background-image: url('https://www.bbcgoodfoodme.com/wp-content/uploads/2026/06/DSC07499-HDR-scaled.jpg');"></div>
+    <div class="hero-vignette"></div>
+
+    <div class="hero-content reveal">
+      <div class="hero-wordmark">
+        <span class="wordmark-top">BATLIWALA</span>
+        <span class="wordmark-sub">~ &amp; CO. ~</span>
+      </div>
+      <div class="vintage-badge" data-i18n="heroBadge">BOMBAY IRANI CAFÉ &amp; BAR &bull; BUSINESS BAY, DUBAI</div>
+      <h1 class="hero-title retro-text" data-i18n="heroTitle">
+        Arre Dikra, Come Hungry.
+      </h1>
+      <p class="hero-subtitle" data-i18n="heroSub">
+        A nostalgic love letter to Bombay&rsquo;s iconic Irani cafés &amp; Parsi heritage &mdash;
+        warm chai, vintage gramophones, emerald tiles, and hearty plates inside DoubleTree by Hilton, Bay Square.
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="#menu-book" class="btn btn-crimson btn-lg" id="heroOpenMenuBtn" data-i18n="heroCtaMenu">
+          Open the Menu Book
+        </a>
+        <button class="btn btn-mustard btn-lg" id="openReserveHero" data-i18n="heroCtaReserve">
+          Reserve on WhatsApp
+        </button>
+      </div>
+
+      <div class="hero-meta">
+        <span data-i18n="hoursWeekday"><strong>Mon–Thu:</strong> 11 AM – 2 AM</span>
+        <span class="dot">&bull;</span>
+        <span data-i18n="hoursWeekend"><strong>Fri–Sun:</strong> 10 AM – 2 AM</span>
+        <span class="dot">&bull;</span>
+        <span data-i18n="locationShort"><strong>Bay Square</strong> &bull; First Floor</span>
+      </div>
+    </div>
+
+    <a href="#dabba" class="scroll-cue" aria-label="Scroll to Lunch Dabba">
+      <span data-i18n="scrollLabel">Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- Checkerboard Divider Strip -->
+  <div class="checker-strip" aria-hidden="true"></div>
+
+  <!-- Farood's Lunch Dabba Spotlight (Matching @batliwaladxb official post!) -->
+  <section class="section dabba-section" id="dabba">
+    <div class="container">
+      <div class="dabba-stage reveal">
+        <div class="dabba-bg" style="background-image: url('https://www.caterermiddleeast.com/cloud/2025/12/19/batliwala-int-2-1024x768.png');"></div>
+        <div class="dabba-overlay"></div>
+
+        <div class="dabba-content">
+          <div class="dabba-top-mark">
+            <img src="logo.jpg" alt="Batliwala &amp; Co." class="dabba-mini-logo" />
+            <span>BATLIWALA ~&amp; CO.~</span>
+          </div>
+
+          <div class="scallop-badge" aria-label="Farood's Lunch Dabba">
+            <span class="badge-script">Farood&rsquo;s</span>
+            <strong class="badge-main">Lunch<br />Dabba</strong>
+          </div>
+
+          <p class="dabba-days retro-sub" data-i18n="dabbaDays">Monday to Thursday &bull; 12 pm to 4 pm</p>
+          <p class="dabba-loc" data-i18n="dabbaLoc">DoubleTree by Hilton, Business Bay</p>
+          <p class="dabba-caption" data-i18n="dabbaCaption">
+            &ldquo;Tardeo for Sardar Pav Bhaji, Dongri for Kheema Pao and Farcha, or Churchgate for Salli Boti &mdash; all packed into one nostalgic Bombay lunch ritual.&rdquo;
+          </p>
+
+          <button class="btn btn-mustard btn-lg" id="openReserveDabba" type="button" data-i18n="dabbaBtn">
+            Book Your Dabba Table
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / Atmosphere Section -->
+  <section class="section story-section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-visuals reveal">
+          <div class="photo-frame frame-main">
+            <img src="https://www.hoteliermiddleeast.com/cloud/2025/12/24/batliwala-int-3.png" alt="Open kitchen glowing behind vintage brass lamps at Batliwala & Co." loading="lazy" />
+            <span class="frame-caption" data-i18n="storyPhotoCaption">Warm emerald tiles &amp; vintage brass &bull; Business Bay</span>
+          </div>
+          <div class="photo-frame frame-float">
+            <img src="https://zwkwaslnfwgwgvirvcqt.supabase.co/storage/v1/object/public/venue-images/batliwala-co_3.jpg" alt="Classic Bombay pao tray with vintage rotary phone" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="story-copy reveal">
+          <p class="eyebrow" data-i18n="storyEyebrow">The Irani Café Heritage</p>
+          <h2 class="section-title retro-heading" data-i18n="storyTitle">Where Old Bombay Meets Dubai Nights</h2>
+          <p class="lead" data-i18n="storyLead">
+            Marble-topped tables, emerald-tiled walls, antique radios, and generous Parsi hospitality crafted for unhurried conversations.
+          </p>
+          <p class="body-text" data-i18n="storyBody">
+            From morning Bun Maska &amp; Irani Chai and weekday Farood&rsquo;s Lunch Dabba to lively evening plates and handcrafted cocktails, Batliwala &amp; Co. celebrates Mumbai&rsquo;s legendary café spirit right inside Bay Square.
+          </p>
+
+          <div class="story-highlights">
+            <div class="highlight-card">
+              <span class="hl-value">11 AM – 2 AM</span>
+              <span class="hl-label" data-i18n="hl1">Open Daily (10 AM Fri–Sun)</span>
+            </div>
+            <div class="highlight-card">
+              <span class="hl-value">Parsi &amp; Bombay</span>
+              <span class="hl-label" data-i18n="hl2">Heirloom Recipes &amp; Street Plates</span>
+            </div>
+            <div class="highlight-card">
+              <span class="hl-value">Burj Views</span>
+              <span class="hl-label" data-i18n="hl3">DoubleTree by Hilton, Bay Square</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D Opening Menu Book + Camera Zoom Experience -->
+  <section class="section menu-section" id="menu-book">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="eyebrow light" data-i18n="menuEyebrow">Interactive House Ledger</p>
+        <h2 class="section-title light retro-text-sm" data-i18n="menuTitle">The Batliwala Menu Book</h2>
+        <p class="section-desc light" data-i18n="menuDesc">
+          Tap the official red bottle-cap menu cover below to flip it open &mdash; the camera glides right inside to explore our signature dishes, chai, and Dabba Lunch.
+        </p>
+      </div>
+
+      <!-- Camera Stage -->
+      <div class="menu-stage" id="menuStage">
+        <div class="camera-rig" id="cameraRig">
+          <div class="book-scene" id="bookScene">
+            <!-- Closed Book Cover -->
+            <div class="book-cover" id="bookCover" role="button" tabindex="0" aria-label="Open Batliwala & Co. menu">
+              <div class="cover-face cover-front">
+                <div class="cover-border">
+                  <div class="corner tl"></div>
+                  <div class="corner tr"></div>
+                  <div class="corner bl"></div>
+                  <div class="corner br"></div>
+                  <span class="cover-est">EST. OLD BOMBAY &bull; DUBAI</span>
+                  <img src="logo.jpg" alt="Batliwala &amp; Co. Bottle Cap Seal" class="cover-logo-img" />
+                  <h3 class="cover-title">Batliwala &amp; Co.</h3>
+                  <p class="cover-sub" data-i18n="brandTag">Bombay Irani Café &amp; Bar</p>
+                  <div class="cover-divider"><span>&#10022;</span></div>
+                  <span class="cover-cta" data-i18n="coverCta">Click to Open Menu</span>
+                </div>
+              </div>
+              <div class="cover-face cover-back">
+                <div class="inner-cover-art">
+                  <p class="quote-script">&ldquo;Arre dikra, good food, strong chai, and stories worth staying late for.&rdquo;</p>
+                  <span class="inner-meta">First Floor &bull; DoubleTree by Hilton &bull; Bay Square</span>
+                  <button class="btn btn-crimson btn-sm" id="closeMenuBtn" type="button" data-i18n="closeCover">Close Cover</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Open Inside Menu Spread -->
+            <div class="book-pages" id="bookPages" aria-hidden="true">
+              <div class="pages-topbar">
+                <div class="pages-brand">
+                  <img src="logo.jpg" alt="Batliwala Logo" class="mini-logo-circle" />
+                  <strong>Batliwala &amp; Co.</strong>
+                </div>
+                <div class="menu-tabs" id="menuTabs" role="tablist">
+                  <button class="menu-tab active" data-category="irani" role="tab" aria-selected="true" data-i18n="tabIrani">Irani Classics</button>
+                  <button class="menu-tab" data-category="street" role="tab" aria-selected="false" data-i18n="tabStreet">Street &amp; Chaat</button>
+                  <button class="menu-tab" data-category="mains" role="tab" aria-selected="false" data-i18n="tabMains">Parsi Mains</button>
+                  <button class="menu-tab" data-category="dabba" role="tab" aria-selected="false" data-i18n="tabDabba">Dabba &amp; Sweets</button>
+                </div>
+                <button class="close-pages-btn" id="closeMenuTopBtn" type="button" title="Close Menu Book">&times;</button>
+              </div>
+
+              <div class="pages-body" id="pagesBody">
+                <!-- Populated dynamically by script.js -->
+              </div>
+
+              <div class="pages-footer">
+                <span class="pages-note" data-i18n="menuNote">* Sample highlight prices reflect verified items; ask our team for the full daily bar &amp; seasonal specials.</span>
+                <button class="btn btn-crimson btn-sm" id="reserveFromMenuBtn" type="button" data-i18n="btnBookWa">Book via WhatsApp</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-helper-row">
+        <button class="btn btn-outline btn-sm" id="toggleBookBtn" type="button" data-i18n="toggleBook">Open / Close Menu Book</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram & Community Polaroid Wall -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="eyebrow" data-i18n="galleryEyebrow">From Our Table to Yours</p>
+        <h2 class="section-title retro-heading"><span data-i18n="galleryTitle">Captured at</span> <span class="ig-handle">@batliwaladxb</span></h2>
+        <p class="section-desc" data-i18n="galleryDesc">
+          Glimpses of our interiors, nostalgic plates, and lively gatherings shared across Dubai. Tap any photo to view it up close.
+        </p>
+      </div>
+
+      <div class="polaroid-wall reveal" id="polaroidWall">
+        <figure class="polaroid tilt-left" data-src="https://www.caterermiddleeast.com/cloud/2025/12/19/batliwala-food-1-1024x768.png" data-caption="Evening pours &amp; colorful Parsi plates — Business Bay">
+          <img src="https://www.caterermiddleeast.com/cloud/2025/12/19/batliwala-food-1-1024x768.png" alt="Batliwala & Co. cocktails and dishes" loading="lazy" />
+          <figcaption data-i18n="cap1">Evening pours &amp; colorful plates</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right" data-src="https://zwkwaslnfwgwgvirvcqt.supabase.co/storage/v1/object/public/venue-images/batliwala-co_2.jpg" data-caption="Pani Puri platter with vintage 90s cassettes">
+          <img src="https://zwkwaslnfwgwgvirvcqt.supabase.co/storage/v1/object/public/venue-images/batliwala-co_2.jpg" alt="Pani Puri platter on wooden table with cassette tapes" loading="lazy" />
+          <figcaption data-i18n="cap2">Chaat &amp; classic Bombay beats</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-slight" data-src="https://www.arabianbusiness.com/cloud/2026/09/03/DSC03455-3_min.jpg" data-caption="Festive street carts &amp; cinema snack lights">
+          <img src="https://www.arabianbusiness.com/cloud/2026/09/03/DSC03455-3_min.jpg" alt="Festive Bombay street food carts" loading="lazy" />
+          <figcaption data-i18n="cap3">Cinema snack corner vibes</figcaption>
+        </figure>
+
+        <figure class="polaroid tilt-right-sm" data-src="https://www.dubaiconfidential.ae/wp-content/uploads/sites/2/2026/02/InteriorDSC05356.jpg" data-caption="Checkered floors &amp; warm cane seating inside Bay Square">
+          <img src="https://www.dubaiconfidential.ae/wp-content/uploads/sites/2/2026/02/InteriorDSC05356.jpg" alt="Checkered floor dining room at Batliwala & Co." loading="lazy" />
+          <figcaption data-i18n="cap4">Checkered floors &amp; long tables</figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-cta">
+        <a href="https://www.instagram.com/batliwaladxb/" target="_blank" rel="noopener noreferrer" class="btn btn-crimson btn-lg" data-i18n="igBtn">
+          Follow @batliwaladxb on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit / Location / Hours Section -->
+  <section class="section visit-section" id="visit">
+    <div class="container">
+      <div class="visit-card reveal">
+        <div class="visit-info">
+          <p class="eyebrow light" data-i18n="visitEyebrow">Find Us in Business Bay</p>
+          <h2 class="section-title light retro-text-sm" data-i18n="visitTitle">Come Hungry. Leave Nostalgic.</h2>
+
+          <div class="visit-list">
+            <div class="visit-item">
+              <strong data-i18n="lblLocation">Location</strong>
+              <span data-i18n="valLocation">First Floor, DoubleTree by Hilton Dubai &ndash; Business Bay, Bay Square, Dubai</span>
+            </div>
+            <div class="visit-item">
+              <strong data-i18n="lblHours">Opening Hours</strong>
+              <span data-i18n="valHours">Mon–Thu: 11:00 AM – 2:00 AM &nbsp;|&nbsp; Fri–Sun: 10:00 AM – 2:00 AM</span>
+            </div>
+            <div class="visit-item">
+              <strong data-i18n="lblWhatsapp">Reservations &amp; WhatsApp</strong>
+              <a href="https://wa.me/971502728727" target="_blank" rel="noopener noreferrer">+971 50 272 8727</a>
+            </div>
+          </div>
+
+          <div class="visit-actions">
+            <button class="btn btn-mustard btn-lg" id="openReserveVisit" type="button" data-i18n="btnReserve">Reserve a Table</button>
+            <a href="https://www.instagram.com/batliwaladxb/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">Instagram</a>
+          </div>
+        </div>
+
+        <div class="visit-visual">
+          <img src="https://www.caterermiddleeast.com/cloud/2025/12/19/batliwala-int-1024x768.png" alt="Vintage bar counter inside Batliwala & Co. Dubai" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-row">
+        <img src="logo.jpg" alt="Batliwala &amp; Co." class="footer-logo-img" />
+        <div>
+          <strong class="footer-brand">Batliwala &amp; Co.</strong>
+          <p class="footer-sub" data-i18n="footerSub">Bombay Irani Café &amp; Bar &bull; Business Bay, Dubai</p>
+        </div>
+      </div>
+      <div class="footer-demo-credit">
+        <span data-i18n="creditPrefix">Interactive Demo Concept crafted by</span> <strong>NexTeam Web Studio</strong>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/971502728727?text=Hi%20Batliwala%20%26%20Co.!%20I%E2%80%99d%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="fab-whatsapp" aria-label="Chat on WhatsApp">
+    <span data-i18n="fabBook">Book</span>
+  </a>
+
+  <!-- WhatsApp Reservation Modal -->
+  <div class="modal-backdrop" id="reserveModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="reserveModalTitle">
+      <button class="modal-close" id="closeReserveModal" aria-label="Close modal">&times;</button>
+      <p class="eyebrow" data-i18n="modalEyebrow">One-Tap Reservation</p>
+      <h3 class="modal-title" id="reserveModalTitle" data-i18n="modalTitle">Book a Table on WhatsApp</h3>
+      <p class="modal-desc" data-i18n="modalDesc">Choose your details below and we&rsquo;ll open WhatsApp with your reservation message ready to send.</p>
+
+      <form id="reserveForm" class="reserve-form">
+        <div class="form-group">
+          <label for="guestName" data-i18n="lblName">Your Name</label>
+          <input type="text" id="guestName" required placeholder="e.g., Alex" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guestCount" data-i18n="lblGuests">Guests</label>
+            <select id="guestCount">
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4" selected>4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8+">8+ Guests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="visitDate" data-i18n="lblDate">Preferred Date</label>
+            <input type="date" id="visitDate" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="visitTime" data-i18n="lblTime">Time &amp; Note</label>
+          <input type="text" id="visitTime" placeholder="e.g., 8:00 PM / Dabba Lunch" />
+        </div>
+        <button type="submit" class="btn btn-crimson btn-full" data-i18n="btnSendWa">Send Reservation on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Polaroids -->
+  <div class="modal-backdrop lightbox-backdrop" id="lightboxModal" aria-hidden="true">
+    <button class="modal-close lightbox-close" id="closeLightbox" aria-label="Close photo">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
